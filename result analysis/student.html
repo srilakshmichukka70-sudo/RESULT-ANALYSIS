@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Login - Springdale School</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+  <div class="bg-white shadow-lg rounded-lg p-8 w-full max-w-md">
+    <h2 class="text-2xl font-bold text-blue-800 mb-6 text-center border-b pb-3">Student Login</h2>
+    <form class="space-y-5" onsubmit="return validateStudentForm()">
+      <div>
+        <label class="block text-sm font-semibold">Roll Number</label>
+        <input id="rollNo" type="text" class="w-full border rounded-lg px-4 py-2 focus:ring focus:ring-blue-300" placeholder="Enter Roll Number" required>
+      </div>
+      <div>
+        <label class="block text-sm font-semibold">Class</label>
+        <select id="classSelect" class="w-full border rounded-lg px-4 py-2 focus:ring focus:ring-blue-300" required>
+          <option value="">Select Class</option>
+          <option>6th</option><option>7th</option><option>8th</option>
+          <option>9th</option><option>10th</option><option>11th</option><option>12th</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-sm font-semibold">Section</label>
+        <div class="flex gap-6 mt-2">
+          <label><input type="radio" name="section" value="A" required> A</label>
+          <label><input type="radio" name="section" value="B"> B</label>
+          <label><input type="radio" name="section" value="C"> C</label>
+        </div>
+      </div>
+      <button type="submit" class="w-full bg-blue-700 text-white py-2 rounded-lg hover:bg-blue-800 transition">Login</button>
+    </form>
+    <p class="text-center mt-6 text-sm">
+      <a href="index.html" class="text-blue-700 hover:underline">← Back to Home</a>
+    </p>
+  </div>
+</body>
+</html>

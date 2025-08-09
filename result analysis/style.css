@@ -1,0 +1,32 @@
+/* Smooth Fade-in Animation */
+.fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Force high-contrast form fields even with Tailwind */
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+  border: 2px solid #6b7280 !important;  /* dark gray border */
+  background-color: #e5e7eb !important;  /* light gray background */
+  border-radius: 0.5rem !important;
+  padding: 0.6rem 0.75rem !important;
+  color: #111827 !important;
+  font-size: 0.95rem !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Focus state - strong blue highlight */
+input:focus:not([type="radio"]):not([type="checkbox"]),
+select:focus,
+textarea:focus {
+  border-color: #2563eb !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.6) !important;
+  outline: none !important;
+}
